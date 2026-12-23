@@ -2,8 +2,8 @@ syntax = "proto3";
 package eu.ostrzyciel.jelly.core.proto.v1;
 
 // Jelly gRPC streaming protocol.
-// Specification document: https://w3id.org/jelly/1.0.0/specification/streaming
-// Protocol version: 1.0.0
+// Specification document: https://w3id.org/jelly/1.2.0/specification/streaming
+// Protocol version: 1.2.0
 
 import "rdf.proto";
 
@@ -12,7 +12,7 @@ message RdfStreamSubscribe {
   // The topic to which the client wants to subscribe (UTF-8 encoded).
   string topic = 1;
   // Optional: the stream options requested by the client.
-  // The server should respond with a stream that matches these options.
+  // The server should respond with a stream that uses compatible options.
   // In case that is not possible, the server must respond with the
   // INVALID_ARGUMENT error.
   RdfStreamOptions requested_options = 2;
